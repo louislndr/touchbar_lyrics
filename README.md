@@ -1,5 +1,7 @@
 # Touch Bar Lyrics
 
+![Touch Bar showing synced lyrics on a blue, purple and orange gradient](docs/hero.png)
+
 Apple Music–style, time-synced lyrics on your MacBook Pro's Touch Bar, with the current song, album
 cover and playback controls, over a gradient made from the album's colors.
 
@@ -13,6 +15,24 @@ Works with **Apple Music** and **Spotify**.
 - **Stays visible in every app**, across the full Touch Bar or next to the Control Strip
 - **Explicit-word censoring**, on by default
 - **Adjustable lyrics timing**, in 0.1 s steps
+
+## Screenshots
+
+Real Touch Bar captures. Click one to see it full size.
+
+**Every album gets its own gradient**, made from the two main colors of its cover:
+
+![Passionfruit: brown, purple and deep blue gradient](docs/passionfruit.png)
+
+![NOKIA: green gradient](docs/nokia.png)
+
+![Take Care: warm brown gradient](docs/take-care.png)
+
+![Classic: gold gradient](docs/classic.png)
+
+**Instrumental breaks** show dots that fill up until the next line:
+
+![Three dots filling up during an instrumental break](docs/instrumental.png)
 
 ## Requirements
 
